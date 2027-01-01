@@ -25,7 +25,7 @@ dependencies = [
   # dependency: the core stays Hydra-free, so only `cli.py` touches either.)
   "omegaconf>=2.3,<3",
   "polars>=1.35,<3",
-  "pyarrow>=17,<27",
+  "pyarrow>=17,<28",
   "pyyaml>=6,<7",
 ]
 
@@ -40,7 +40,7 @@ dev = [
   # hook. Pinning it here (in addition to the pre-commit hook's
   # additional_dependencies) gives a single source of truth and keeps local
   # `uv run mdformat ...` runs consistent with CI pre-commit runs.
-  "shfmt-py==4.2.0",
+  "shfmt-py==4.3.0",
 ] # Add your development (lint, test) dependencies here
 docs = [] # Add your documentation dependencies here (I recommend mkdocs-material)
 
